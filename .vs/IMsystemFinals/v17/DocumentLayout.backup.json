@@ -1,0 +1,720 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|c:\\users\\karl de paz\\source\\repos\\imsystemfinals\\imsystemfinals\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\issuebillctrl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\issuebillctrl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\fee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\fee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\issuebillctrl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\issuebillctrl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\addfee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\addfee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\addfee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\addfee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\invoicecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\invoicecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\bills.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\bills.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\transactionreceipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\transactionreceipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\dashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\dashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\otherfunctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\otherfunctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\invoicecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\invoicecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\transactioncard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\transactioncard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\transactioncard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\transactioncard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\dashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\dashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\issuebillctrl.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\issuebillctrl.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\transactioncontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\transactioncontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\transactioncontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\transactioncontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\invoicecontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\invoicecontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\transactionreceipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\transactionreceipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\transactionreceipt.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\transactionreceipt.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\fees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\fees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\transactioncontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\transactioncontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\studentcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\studentcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\studentslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\studentslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\studentslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\studentslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\studentcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\studentcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\editfee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\editfee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\editdatactrl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\editdatactrl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\addstudentdata.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\addstudentdata.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\editfee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\editfee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\editbills.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\editbills.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\searchstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\searchstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\editfee.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\editfee.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\searchstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\searchstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\imsystemfinals\\addguardianctrl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74A4B25C-9362-4CDC-9E37-1C15D05A27DA}|IMsystemFinals\\IMsystemFinals.csproj|solutionrelative:imsystemfinals\\addguardianctrl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Bills.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\Bills.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\Bills.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\Bills.cs",
+              "RelativeToolTip": "IMsystemFinals\\Bills.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAUwC4AAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T12:13:45.104Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\Payment.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\Payment.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\Payment.cs",
+              "RelativeToolTip": "IMsystemFinals\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T09:20:20.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IssueBillCtrl.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\IssueBillCtrl.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\IssueBillCtrl.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\IssueBillCtrl.cs",
+              "RelativeToolTip": "IMsystemFinals\\IssueBillCtrl.cs",
+              "ViewState": "AgIAAOkAAAAAAAAAAAAIwAwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T14:18:56.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IssueBillCtrl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\IssueBillCtrl.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\IssueBillCtrl.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\IssueBillCtrl.cs [Design]",
+              "RelativeToolTip": "IMsystemFinals\\IssueBillCtrl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T03:30:20.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InvoiceControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\InvoiceControl.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\InvoiceControl.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\InvoiceControl.cs [Design]",
+              "RelativeToolTip": "IMsystemFinals\\InvoiceControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T12:58:32.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Fee.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\Fee.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\Fee.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\Fee.cs",
+              "RelativeToolTip": "IMsystemFinals\\Fee.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAIwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T12:59:22.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddFee.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\AddFee.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\AddFee.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\AddFee.cs [Design]",
+              "RelativeToolTip": "IMsystemFinals\\AddFee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T09:13:38.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddFee.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\AddFee.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\AddFee.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\AddFee.cs",
+              "RelativeToolTip": "IMsystemFinals\\AddFee.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T12:48:56.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TransactionReceipt.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\TransactionReceipt.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\TransactionReceipt.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\TransactionReceipt.cs [Design]",
+              "RelativeToolTip": "IMsystemFinals\\TransactionReceipt.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T01:43:14.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\Person.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\Person.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\Person.cs",
+              "RelativeToolTip": "IMsystemFinals\\Person.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAADwv0gAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T14:23:20.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Database.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\Database.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\Database.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\Database.cs",
+              "RelativeToolTip": "IMsystemFinals\\Database.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T06:24:57.676Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DashboardControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\DashboardControl.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\DashboardControl.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\DashboardControl.cs [Design]",
+              "RelativeToolTip": "IMsystemFinals\\DashboardControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T23:11:07.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OtherFunctions.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\OtherFunctions.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\OtherFunctions.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\OtherFunctions.cs",
+              "RelativeToolTip": "IMsystemFinals\\OtherFunctions.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwBkAAAB9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T12:54:43.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InvoiceControl.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\InvoiceControl.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\InvoiceControl.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\InvoiceControl.cs",
+              "RelativeToolTip": "IMsystemFinals\\InvoiceControl.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAiwM4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T09:32:11.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\MainForm.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\MainForm.cs [Design]",
+              "RelativeToolTip": "IMsystemFinals\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T09:25:56.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\MainForm.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\MainForm.cs",
+              "RelativeToolTip": "IMsystemFinals\\MainForm.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAApwCQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T09:26:01.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TransactionCard.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\TransactionCard.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\TransactionCard.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\TransactionCard.cs",
+              "RelativeToolTip": "IMsystemFinals\\TransactionCard.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAADwvyEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T01:42:19.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TransactionCard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\TransactionCard.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\TransactionCard.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\TransactionCard.cs [Design]",
+              "RelativeToolTip": "IMsystemFinals\\TransactionCard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T01:42:14.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DashboardControl.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\DashboardControl.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\DashboardControl.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\DashboardControl.cs",
+              "RelativeToolTip": "IMsystemFinals\\DashboardControl.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIA5wBcAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T12:55:22.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IssueBillCtrl.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\IssueBillCtrl.Designer.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\IssueBillCtrl.Designer.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\IssueBillCtrl.Designer.cs",
+              "RelativeToolTip": "IMsystemFinals\\IssueBillCtrl.Designer.cs",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAgwO8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T14:54:17.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TransactionControl.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\TransactionControl.Designer.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\TransactionControl.Designer.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\TransactionControl.Designer.cs",
+              "RelativeToolTip": "IMsystemFinals\\TransactionControl.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T16:31:30.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TransactionControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\TransactionControl.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\TransactionControl.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\TransactionControl.cs [Design]",
+              "RelativeToolTip": "IMsystemFinals\\TransactionControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T01:42:10.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "InvoiceControl.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\InvoiceControl.Designer.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\InvoiceControl.Designer.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\InvoiceControl.Designer.cs",
+              "RelativeToolTip": "IMsystemFinals\\InvoiceControl.Designer.cs",
+              "ViewState": "AgIAADIBAAAAAAAAAAAtwD8BAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T09:33:07.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TransactionReceipt.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\TransactionReceipt.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\TransactionReceipt.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\TransactionReceipt.cs",
+              "RelativeToolTip": "IMsystemFinals\\TransactionReceipt.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAMwD8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T01:45:56.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Fees.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\Fees.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\Fees.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\Fees.cs",
+              "RelativeToolTip": "IMsystemFinals\\Fees.cs",
+              "ViewState": "AgIAAOwAAAAAAAAAAAAqwM0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T09:42:47.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TransactionReceipt.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\TransactionReceipt.Designer.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\TransactionReceipt.Designer.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\TransactionReceipt.Designer.cs",
+              "RelativeToolTip": "IMsystemFinals\\TransactionReceipt.Designer.cs",
+              "ViewState": "AgIAABYBAAAAAAAAAAAlwCYBAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T01:49:12.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TransactionControl.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\TransactionControl.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\TransactionControl.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\TransactionControl.cs",
+              "RelativeToolTip": "IMsystemFinals\\TransactionControl.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAWwBsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T01:53:47.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "StudentCard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\StudentCard.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\StudentCard.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\StudentCard.cs [Design]",
+              "RelativeToolTip": "IMsystemFinals\\StudentCard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T02:17:17.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "StudentCard.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\StudentCard.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\StudentCard.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\StudentCard.cs",
+              "RelativeToolTip": "IMsystemFinals\\StudentCard.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T02:17:20.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "StudentsList.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\StudentsList.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\StudentsList.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\StudentsList.cs [Design]",
+              "RelativeToolTip": "IMsystemFinals\\StudentsList.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T02:17:56.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "StudentsList.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\StudentsList.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\StudentsList.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\StudentsList.cs",
+              "RelativeToolTip": "IMsystemFinals\\StudentsList.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwBQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T02:17:59.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "EditFee.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\EditFee.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\EditFee.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\EditFee.cs [Design]",
+              "RelativeToolTip": "IMsystemFinals\\EditFee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T11:35:47.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "EditDataCtrl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\EditDataCtrl.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\EditDataCtrl.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\EditDataCtrl.cs [Design]",
+              "RelativeToolTip": "IMsystemFinals\\EditDataCtrl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T09:33:40.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\LoginForm.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\LoginForm.cs [Design]",
+              "RelativeToolTip": "IMsystemFinals\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T09:27:17.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AddStudentData.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\AddStudentData.Designer.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\AddStudentData.Designer.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\AddStudentData.Designer.cs",
+              "RelativeToolTip": "IMsystemFinals\\AddStudentData.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T15:17:54.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\App.config",
+              "RelativeDocumentMoniker": "IMsystemFinals\\App.config",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\App.config",
+              "RelativeToolTip": "IMsystemFinals\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-06-06T15:17:55.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "EditFee.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\EditFee.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\EditFee.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\EditFee.cs",
+              "RelativeToolTip": "IMsystemFinals\\EditFee.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA7wDcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:22:47.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "EditFee.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\EditFee.Designer.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\EditFee.Designer.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\EditFee.Designer.cs",
+              "RelativeToolTip": "IMsystemFinals\\EditFee.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T09:23:00.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "EditBills.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\EditBills.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\EditBills.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\EditBills.cs [Design]",
+              "RelativeToolTip": "IMsystemFinals\\EditBills.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T11:10:14.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "SearchStudent.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\SearchStudent.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\SearchStudent.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\SearchStudent.cs",
+              "RelativeToolTip": "IMsystemFinals\\SearchStudent.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswCcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T14:19:28.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SearchStudent.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\SearchStudent.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\SearchStudent.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\SearchStudent.cs [Design]",
+              "RelativeToolTip": "IMsystemFinals\\SearchStudent.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T14:19:26.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\Program.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\Program.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\Program.cs",
+              "RelativeToolTip": "IMsystemFinals\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T09:26:43.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AddGuardianCtrl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\AddGuardianCtrl.cs",
+              "RelativeDocumentMoniker": "IMsystemFinals\\AddGuardianCtrl.cs",
+              "ToolTip": "C:\\Users\\Karl de Paz\\source\\repos\\IMsystemFinals\\IMsystemFinals\\AddGuardianCtrl.cs [Design]",
+              "RelativeToolTip": "IMsystemFinals\\AddGuardianCtrl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T03:28:24.747Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
